@@ -33,14 +33,14 @@ iframe{border:0;width:1920px;height:1080px;display:block;background:#edd9cf}
 #small.on{display:block}
 #small .ph{height:46vh;min-height:220px;background:#1d212b url(img/hs0.jpg) center/cover}
 #small .in{padding:24px 20px 36px;max-width:560px}
-#small .lg{height:40px;width:auto;display:block;margin:0 0 20px}
+#small .lg{display:block;margin:0 0 20px;font:800 34px/41px Inter,system-ui,sans-serif;letter-spacing:-.02em;color:#1c1028}
 #small h1{margin:0 0 12px;font-size:32px;line-height:1.15;font-weight:800;letter-spacing:-.03em;word-break:keep-all}
 #small p{margin:0 0 24px;font-size:17px;line-height:1.65;color:rgba(28,16,40,.82);word-break:keep-all}
 #small button{font:700 18px/1 'Courier Prime',monospace;background:#1c1028;color:#fbf7f4;border:0;padding:16px 20px;cursor:pointer}
 #small button:focus-visible{outline:2px solid #e45851;outline-offset:4px}
 </style></head>
 <body>
-<div id="small" role="dialog" aria-modal="true" aria-labelledby="smallH"><div class="ph" aria-hidden="true"></div><div class="in"><img class="lg" src="img/logo-l.png" alt="PINed"><h1 id="smallH">발밑까지 아름다운 나라</h1><p>PINed는 1920×1080 화면에 맞춰 만든 웹 프로토타입이에요. 노트북이나 데스크톱에서 열면 스티커를 벗겨 풍경 아래의 과학까지 볼 수 있어요.</p><button type="button" id="smallGo">[ 그래도 보기 ]</button></div></div>
+<div id="small" role="dialog" aria-modal="true" aria-labelledby="smallH"><div class="ph" aria-hidden="true"></div><div class="in"><p class="lg" role="img" aria-label="PINed">PINed</p><h1 id="smallH">발밑까지 아름다운 나라</h1><p>PINed는 1920×1080 화면에 맞춰 만든 웹 프로토타입이에요. 노트북이나 데스크톱에서 열면 스티커를 벗겨 풍경 아래의 과학까지 볼 수 있어요.</p><button type="button" id="smallGo">[ 그래도 보기 ]</button></div></div>
 <div class="stage"><div class="frame" id="fr"><iframe id="pf" src="prototype.html" title="PINed, 1920 by 1080"></iframe><div id="veil" aria-hidden="true"></div></div></div>
 <script src="flow.js"></script>
 <script>
